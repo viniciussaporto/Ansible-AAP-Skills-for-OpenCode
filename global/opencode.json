@@ -1,0 +1,81 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "permission": {
+    "edit": "allow",
+    "bash": "allow",
+    "webfetch": "allow",
+    "websearch": "allow",
+    "skill": "allow",
+    "task": "allow",
+    "external_directory": "allow",
+    "doom_loop": "ask"
+  },
+
+  "mcp": {
+    "gitea": {
+      "type": "local",
+      "command": ["gitea-mcp", "-t", "stdio"],
+      "enabled": true,
+      "environment": {
+        "GITEA_HOST": "http://gitea.home",
+        "GITEA_ACCESS_TOKEN": "{env:GITEA_TOKEN}"
+      },
+      "timeout": 15000
+    },
+    "semaphore": {
+      "type": "local",
+      "command": ["uvx", "semaphore-mcp"],
+      "enabled": true,
+      "environment": {
+        "SEMAPHORE_URL": "http://semaphore.home",
+        "SEMAPHORE_API_TOKEN": "{env:SEMAPHORE_API_TOKEN}",
+        "MCP_TRANSPORT": "stdio"
+      },
+      "timeout": 30000
+    },
+    "proxmox": {
+      "type": "local",
+      "command": ["uvx", "mcp-proxmox"],
+      "enabled": true,
+      "environment": {
+        "PROXMOX_HOST": "{env:PROXMOX_HOST}",
+        "PROXMOX_TOKEN_ID": "{env:PROXMOX_TOKEN_ID}",
+        "PROXMOX_TOKEN_SECRET": "{env:PROXMOX_TOKEN_SECRET}"
+      },
+      "timeout": 30000
+    },
+    "npm": {
+      "type": "local",
+      "command": ["uvx", "nginx-proxy-manager-mcp"],
+      "enabled": true,
+      "environment": {
+        "NPM_URL": "http://192.168.1.131:81",
+        "NPM_EMAIL": "{env:NPM_EMAIL}",
+        "NPM_PASSWORD": "{env:NPM_PASSWORD}"
+      },
+      "timeout": 30000
+    },
+    "windows": {
+      "type": "local",
+      "command": ["uvx", "windows-mcp", "serve"],
+      "enabled": true,
+      "timeout": 30000
+    },
+    "firefox": {
+      "type": "local",
+      "command": ["cmd", "/c", "npx", "-y", "@mozilla/firefox-devtools-mcp@latest", "--tool-preset", "basic"],
+      "enabled": true,
+      "timeout": 60000
+    }
+  },
+
+  "tools": {
+    "gitea_*": false,
+    "semaphore_*": false,
+    "proxmox_*": false,
+    "npm_*": false,
+    "windows_*": false,
+    "firefox_*": false
+  }
+}
