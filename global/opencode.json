@@ -18,7 +18,7 @@
       "command": ["gitea-mcp", "-t", "stdio"],
       "enabled": true,
       "environment": {
-        "GITEA_HOST": "http://gitea.home",
+        "GITEA_HOST": "http://gitea.lan",
         "GITEA_ACCESS_TOKEN": "{env:GITEA_TOKEN}"
       },
       "timeout": 15000
@@ -28,7 +28,7 @@
       "command": ["uvx", "semaphore-mcp"],
       "enabled": true,
       "environment": {
-        "SEMAPHORE_URL": "http://semaphore.home",
+        "SEMAPHORE_URL": "http://semaphore.lan",
         "SEMAPHORE_API_TOKEN": "{env:SEMAPHORE_API_TOKEN}",
         "MCP_TRANSPORT": "stdio"
       },

@@ -8,7 +8,7 @@ metadata:
 # Proxmox VE operations
 
 ## Facts to get right
-- The API lives on each node at `https://<node>:8006/api2/json` with a self-signed certificate unless replaced. `http://proxmox.home/` is only a UI entry point; the MCP talks to the node.
+- The API lives on each node at `https://<node>:8006/api2/json` with a self-signed certificate unless replaced. `http://proxmox.lan/` is only a UI entry point; the MCP talks to the node.
 - Writes are asynchronous: the API returns a UPID. A change is done only when that task reports `OK`. Poll it, or use the MCP's wait option.
 - VM ids are cluster-wide integers; names are not unique. Resolve name → vmid → node before acting.
 - QEMU guest agent is needed for IPs, filesystem freeze during snapshot, and exec inside VMs; LXC containers do not use it.

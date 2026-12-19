@@ -1,6 +1,6 @@
 ---
 name: issue-tracking
-description: "Running the lifecycle of a bug, incident or task in the self-hosted Gitea at http://gitea.home - creating well-formed issues, triage (severity, labels, milestone, assignee), reproducing and root-causing, fixing on a branch, opening a pull request linked to the issue, verifying, and closing with a resolution note; plus incident write-ups and follow-up issues. Use when asked to open, triage, update, investigate, fix or close an issue, when a failure should be tracked, when a PR must reference an issue, or when a request mentions 'ticket', 'bug', 'incident', 'root cause', 'postmortem' or an issue number like #42."
+description: "Running the lifecycle of a bug, incident or task in the self-hosted Gitea at http://gitea.lan - creating well-formed issues, triage (severity, labels, milestone, assignee), reproducing and root-causing, fixing on a branch, opening a pull request linked to the issue, verifying, and closing with a resolution note; plus incident write-ups and follow-up issues. Use when asked to open, triage, update, investigate, fix or close an issue, when a failure should be tracked, when a PR must reference an issue, or when a request mentions 'ticket', 'bug', 'incident', 'root cause', 'postmortem' or an issue number like #42."
 metadata:
   version: "1.0.0"
 ---

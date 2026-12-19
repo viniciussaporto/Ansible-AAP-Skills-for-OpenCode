@@ -1,6 +1,6 @@
 ---
 name: semaphore-ops
-description: "Operating the self-hosted Semaphore UI at http://semaphore.home through its MCP server or REST API - finding projects, task templates, inventories, repositories, environments and key-store entries; launching and monitoring tasks; reading task output; stopping tasks; creating or updating templates, inventories and schedules; and diagnosing failed runs. Use whenever a request mentions Semaphore, a template or task id, running a playbook 'on the real hosts', scheduling a playbook, or why a Semaphore run failed."
+description: "Operating the self-hosted Semaphore UI at http://semaphore.lan through its MCP server or REST API - finding projects, task templates, inventories, repositories, environments and key-store entries; launching and monitoring tasks; reading task output; stopping tasks; creating or updating templates, inventories and schedules; and diagnosing failed runs. Use whenever a request mentions Semaphore, a template or task id, running a playbook 'on the real hosts', scheduling a playbook, or why a Semaphore run failed."
 metadata:
   version: "1.0.0"
 ---
@@ -15,7 +15,7 @@ Project → Repositories (git source, branch) + Inventories + Environments (extr
 2. Read the template: playbook path, repository branch, inventory, environment, whether it allows CLI args / branch override / check mode.
 3. For anything that changes hosts, run first with check mode (`--check --diff` as CLI args if the template allows them) and read the diff.
 4. Launch the real run; poll task status until `success`, `error` or `stopped`; fetch the output.
-5. Report: task id, status, duration, changed/failed host counts from the recap, and the link `http://semaphore.home/project/<p>/history`.
+5. Report: task id, status, duration, changed/failed host counts from the recap, and the link `http://semaphore.lan/project/<p>/history`.
 
 ## Reading a failed task
 - Go to the first `fatal:` or `FAILED!` line, not the last line.

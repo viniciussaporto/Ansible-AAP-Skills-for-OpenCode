@@ -12,9 +12,9 @@ Vinícius, DevOps/monitoring engineer. Direct, technically precise answers. Crit
 
 | Service | URL | Reached through |
 |---|---|---|
-| Gitea | http://gitea.home/ | `gitea` MCP (infra agent) |
-| Semaphore UI | http://semaphore.home/ | `semaphore` MCP (infra agent) |
-| Proxmox VE | http://proxmox.home/ (API: node on :8006) | `proxmox` MCP (infra agent) |
+| Gitea | http://gitea.lan/ | `gitea` MCP (infra agent) |
+| Semaphore UI | http://semaphore.lan/ | `semaphore` MCP (infra agent) |
+| Proxmox VE | http://proxmox.lan/ (API: node on :8006) | `proxmox` MCP (infra agent) |
 | Nginx Proxy Manager admin | http://192.168.1.131:81/ | `npm` MCP (infra agent) |
 
 ## Agents
